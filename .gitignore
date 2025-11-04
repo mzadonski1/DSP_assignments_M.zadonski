@@ -1,0 +1,11 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+mp3/
+*.mp3
+
+.DS_Store
+Thumbs.db
+.vscode/
